@@ -7,4 +7,4 @@ Find, here:
 * Motivation for i-DST Software
 * Target users
 
-<img src="https://github.com/i-DST/wiki/blob/master/wikifiles/iDST_OverViewFigures/iDST_PuzzleOnly_Large.png" width="350">
+<img src="https://github.com/i-DST/wiki/blob/master/wikifiles/iDST_OverViewFigures/iDST_PuzzleOnly_Large.png" width="500">
