@@ -2,7 +2,7 @@
 ## [[Home]]
 ## Background
 * Motivation
-* Target User
+* Target Users
 ## Model Algorithms
 ## Site-Scale Tool
 * Rainfall
