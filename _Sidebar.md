@@ -1,7 +1,7 @@
 # Navigation
 ## [[Home]]
 ## Background
-* Motivation
+* [[Motivation]]
 * Target Users
 ## Model Algorithms
 ## Site-Scale Tool
