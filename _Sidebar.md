@@ -3,16 +3,19 @@
 ## Background
 * [[Motivation]]
 * Target Users
+## Download and Install
+* How to download
 ## Model Algorithms
-### Site-Scale Tool
+### Site-Scale Algorithms
 * Rainfall
 * Runoff
 * Water Quality
 * Stormwater BMPs 
-### Sewer-Shed Scale Tool
+### Sewershed Scale Algorithms
 * Rainfall
 * Runoff
 * Water Quality
 * Stormwater BMPs 
-### Both Tools
+### Common Algorithms
 * Climate Change
+* 
